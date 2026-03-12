@@ -7,7 +7,7 @@ I love building things, solving problems, and exploring the tech world with curi
 
 ## 💻 About Me
 
-- 🎓 2nd-year undergraduate studying Artificial Intelligence & Machine Learning  
+- 🎓 3rd-year undergraduate studying Artificial Intelligence & Machine Learning  
 - 🔭 Passionate about coding, learning, and building — from algorithms to full-stack apps to blockchain  
 - 💡 Always up for hackathons, experimental projects, and new ideas  
 
@@ -29,12 +29,11 @@ Here are a few of my key repositories — check them out on GitHub for code, rea
 
 | Project | Description |
 |--------|-------------|
-| **TC_Extension** | A browser extension / tool (or web-project) — *(add a short description of what this extension does)* |
+| **TC_Extension** | A browser extension/tool (or web-project) — AI-powered Chrome extension that analyzes website Terms & Conditions to generate a clear summary, highlight potential risks, and identify user-friendly clauses directly in the browser. |
 | **NewzScrapper** | A news-scraping / aggregator tool — fetches articles/data automatically to help with news analysis or aggregation. |
 | **CalendarAgent** | A scheduling/ calendar-based project — possibly automating or managing events or task scheduling via a custom agent. |
 | **AI-Smart-Contract-Auditor** | A Solidity smart-contract security tool that uses AI / automated checks to analyse contract code for vulnerabilities and provide audit feedback. |
 
-> _Note: Replace or expand the description for each project with the specific purpose, tech used or live link if available._  
 
 ---
 
@@ -59,8 +58,7 @@ Here are a few of my key repositories — check them out on GitHub for code, rea
 ## 📫 Connect With Me
 
 - GitHub: [@tecanmol](https://github.com/tecanmol)  
-- LinkedIn: *(add your LinkedIn URL here if you like)*  
-- Email: *(add if you want visitors to contact you)*  
+- LinkedIn: [Profile](https://www.linkedin.com/in/anmol-pandey-6323b220a/)   
 
 ---  
 
